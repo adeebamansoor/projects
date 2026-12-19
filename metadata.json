@@ -1,0 +1,6 @@
+{
+  "name": "PathForge AI",
+  "description": "AI-powered career and skill planner helping students, graduates, and beginner developers analyze skill gaps, follow a realistic 12-week learning roadmap, plan daily study tasks, and build portfolio projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
